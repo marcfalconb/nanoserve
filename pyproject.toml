@@ -1,0 +1,16 @@
+[project]
+name = "nanoserve"
+version = "0.1.0"
+description = "High-Throughput Inference Engine from Scratch: PagedAttention, Continuous Batching & Speculative Decoding"
+requires-python = ">=3.11"
+dependencies = [
+    "pytest>=9.2.0",
+    "tabulate>=0.10.0",
+    "torch>=2.15.0",
+    "tqdm>=4.70.1",
+    "transformers>=5.27.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
