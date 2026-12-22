@@ -1,0 +1,63 @@
+tests/test_prefix_cache.py
+  s_839dc23e124d70::t_a18ee73b49ebe8 1-32
+src/cache/block_allocator.py
+  s_839dc23e124d70::t_5ae4302abde4b3 1-135
+src/speculative/draft_verifier.py
+  s_839dc23e124d70::t_f8ed5aaaa9070b 1-49
+.gitignore
+  s_0a95a54160f4fc::t_fb0e4f218ded36 8-18
+  s_0a95a54160f4fc::t_84fecd7e7fa7a3 5-7
+src/attention/paged_attention.py
+  s_839dc23e124d70::t_e7d1e3c0b6c831 1-56
+README.md
+  s_839dc23e124d70::t_ee2971d644dd0e 1-121
+src/scheduler/continuous_batch.py
+  s_839dc23e124d70::t_163da37e205083 1-82
+main.py
+  s_839dc23e124d70::t_39fc55db5b7309 1-164
+tests/test_block_allocator.py
+  s_839dc23e124d70::t_c457f59b962f39 1-80
+src/benchmark/profiler.py
+  s_839dc23e124d70::t_a12bfed612ee5b 1-70
+tests/test_scheduler.py
+  s_839dc23e124d70::t_b3eae3cb954940 1-46
+src/prefix/prefix_cache.py
+  s_839dc23e124d70::t_28af5050551431 1-48
+tests/test_speculative.py
+  s_839dc23e124d70::t_9506c2607ad93d 1-67
+tests/test_paged_attention.py
+  s_839dc23e124d70::t_ad18351e719ad2 1-67
+pyproject.toml
+  s_839dc23e124d70::t_5cc574c85acf64 4-16
+  s_839dc23e124d70::t_4465861751d990 1-3
+.python-version
+  s_839dc23e124d70::t_ac76e49b93b484 1
+reports/nanoserve_report.md
+  s_839dc23e124d70::t_a7c92b7f887281 1-51
+uv.lock
+  s_839dc23e124d70::t_654faca87b73ce 1-1508
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a0e90f30c1dcf214166d861de0f527fac540d468",
+  "prompts": {},
+  "sessions": {
+    "s_0a95a54160f4fc": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "708e30b3-3885-49a8-b489-fdd81b3cce82",
+        "model": "gemini-3.8-flash"
+      },
+      "human_author": "Marc Falcón <marcfalconbarau@gmail.com>"
+    },
+    "s_839dc23e124d70": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "5adbae21-3412-422c-b3e8-c73a4046c214",
+        "model": "gemini-3.8-flash"
+      },
+      "human_author": "Marc Falcón <marcfalconbarau@gmail.com>"
+    }
+  }
+}
