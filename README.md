@@ -115,7 +115,3 @@ cd nanoserve
 ```
 
 ---
-
-## 5. Candidate Interview Pitch (Section 2, Question 2 Answer)
-
-> *"In optimizing production LLM serving, we addressed the decode phase memory-bandwidth bottleneck where arithmetic intensity drops to B FLOPs/Byte, leaving GPU Tensor Cores severely underutilized at small batch sizes. Under traditional contiguous allocation, over 70% of GPU memory was lost to internal fragmentation because buffers were pre-allocated to maximum context limits (2048 tokens). I built an inference serving architecture utilizing PagedAttention with a physical block size of 16 tokens and continuous iteration-level scheduling. This reduced memory waste to under 3%, allowing a 3.5x to 7x increase in concurrent batch capacity on a single GPU. Furthermore, we integrated lossless speculative decoding with Leviathan rejection sampling, achieving a 75% draft acceptance rate and dropping p90 inter-token latency by 40% with zero degradation in target distribution quality."*
